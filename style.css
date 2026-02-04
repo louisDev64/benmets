@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  body {
+    background: #fffaf3;
+    color: #333;
+    overflow-x: hidden;
+  }
+
+  header {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.7)), url('image africaine (10).png') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    animation: fadeIn 2s ease;
+
+  }
+
+  header h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    animation: venu 1.5s ease;
+  }
+
+  header p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    animation: glissade 1.5s ease;
+  }
+
+  header button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #ff9800;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.3s, background 0.3s;
+  }
+
+  header button:hover {
+    transform: scale(1.1);
+    background: #e68900;
+  }
+
+  section {
+    
+    padding: 80px 8%;
+  }
+
+  .section-enhaut{
+   
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2.2rem;
+    color: #8b4513;
+    position: relative;
+    animation: zoom 1.5s ease;
+    
+  }
+ 
+  .mets {
+    display:flex;
+    width: 70rem;
+    gap: 30px;
+  }
+
+  .carte{
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transform: translateY(40px);
+    opacity: 0;
+    animation: aprt 1s forwards;
+  }
+
+  .carte:nth-child(1) { animation-delay: 0.2s; }
+  .carte:nth-child(2) { animation-delay: 0.4s; }
+  .carte:nth-child(3) { animation-delay: 0.6s; }
+  .carte:nth-child(4) { animation-delay: 0.8s; }
+
+  .carte img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.4s;
+  }
+
+  .carte:hover img {
+    transform: scale(1.1);
+  }
+
+  .carte-contenu {
+    padding: 20px;
+    text-align: center;
+  }
+
+  .carte-contenu h3 {
+    margin-bottom: 10px;
+    color: #ff9800;
+  }
+
+  .carte-contenu p {
+    font-size: 0.95rem;
+    color: #555;
+  }
+
+  .zoom{
+    background: linear-gradient(120deg, #fff3e0, #ffe0b2);
+    border-radius: 30px;
+    padding: 60px;
+    text-align: center;
+    animation: zoom 2s ease;
+  }
+
+  .zoom h2 {
+    margin-bottom: 20px;
+    color: #8b4513;
+  }
+
+  footer {
+    background: #3e2723;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+  }
+
+  footer p {
+    font-size: 0.9rem;
+  }
+
+  
+  @keyframes zoom {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes venu {
+    from { transform: translateY(-40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+
+  @keyframes glissade {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+
+  @keyframes aprt {
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+  .grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 15px;
+padding: 20px;
+}
+
+.grid img {
+width: 100%;
+height: 250px;
+border-radius: 8px;
+transition: transform 0.3s;
+}
+
+.grid img:hover {
+transform: scale(1.05);
+}

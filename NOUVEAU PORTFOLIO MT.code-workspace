@@ -1,0 +1,23 @@
+{
+	"folders": [
+		{
+			"path": "../../Desktop/NOUVEAU PORTFOLIO MT"
+		},
+		{
+			"path": "../../Desktop/Essai portfolio"
+		},
+		{
+			"path": "../../Desktop/300"
+		},
+		{
+			"path": "../../Desktop/Mes essai Animation"
+		},
+		{
+			"path": "../../Desktop/Site de presentation de mets Africain"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Site de presentation de mets Africain",
+		"liveServer.settings.port": 5501
+	}
+}
